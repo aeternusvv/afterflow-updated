@@ -132,7 +132,7 @@ sevend (@pr7d)
 dynamic mod
 whitechocolate
 click before frames
-
+.
 lucide.dev for icon
 
 ## warnings
